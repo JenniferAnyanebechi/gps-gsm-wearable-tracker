@@ -93,3 +93,27 @@ B.Eng. Telecommunications Engineering
 Air Force Institute of Technology, Kaduna, Nigeria
 
 Research interests: Wireless Communications, Embedded Systems, Internet of Things (IoT), Electronic Engineering and Engineering Research.
+
+
+---
+
+## Project Documentation
+
+### 1. System Block Diagram
+
+The block diagram illustrates the overall architecture of the GPS-GSM wearable tracking device and the interaction between its major hardware components.
+
+![System Block Diagram](images/Block%20diagram.jpg)
+
+### 2. System Flowchart
+
+The flowchart presents the operational sequence of the device, from system initiation and GPS positioning to emergency alert transmission.
+
+![System Flowchart](images/System_Flowchart.jpg)
+
+### 3. Prototype Photograph
+
+The photograph shows the physical prototype of the developed GPS-GSM wearable tracking device.
+
+![GPS-GSM Wearable Tracker Prototype](images/Prototype.jpg)
+
