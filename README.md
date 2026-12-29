@@ -74,13 +74,16 @@ This project provided practical experience in:
 
 ## Conference Research
 
-This work is associated with the conference paper:
+This project is associated with the conference paper:
 
 **"Low-Cost GPS-GSM Wearable Tracker with Emergency Alerting for Personal Safety."**
 
-Presented at IEEE NIGERCON 2026.
+- **Conference:** IEEE NIGERCON 2026
+- **Paper ID:** 279
+- **eCF Number:** 806355
+- **Publication Status:** Accepted for inclusion in the IEEE NIGERCON 2026 Conference Proceedings.
 
-Authors: Jennifer Anyanebechi, Christopher Alabi, Franklin Njoku and Adetola Adelaja.
+**Authors:** Jennifer Anyanebechi, Christopher Alabi, Franklin Njoku and Adetola Adelaja.
 
 ## Project Status
 
