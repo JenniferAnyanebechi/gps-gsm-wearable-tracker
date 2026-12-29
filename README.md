@@ -1,4 +1,5 @@
 # Low-Cost GPS-GSM Wearable Tracker with Emergency Alerting for Personal Safety
+![GPS-GSM Wearable Tracker Prototype](images/Prototype.jpg)
 
 An engineering project focused on the design and construction of a low-cost wearable tracking device that uses GPS positioning and GSM communication to support personal safety through emergency notifications.
 
